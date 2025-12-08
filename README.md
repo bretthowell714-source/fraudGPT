@@ -78,4 +78,14 @@ The proliferation of this tool lowers the barrier to entry for cybercriminals (S
 
 -----
 
+> **⚠️ DISCLAIMER**
+>
+> **This repository is provided exclusively for educational and research purposes (Cybersecurity Threat Intelligence).**
+>
+> The developers and contributors **do not encourage, endorse, or condone** the use of this tool in real-world scenarios or for any illegal activities. The information provided herein is intended to help security researchers and organizations understand the capabilities of offensive AI tools to better defend against them.
+>
+> The authors assume no liability for any misuse of the information or code contained in this repository. Use this information responsibly and in accordance with applicable laws.
+
+-----
+
 *End of Document*
