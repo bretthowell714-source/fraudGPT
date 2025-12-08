@@ -42,6 +42,23 @@ Modules for target acquisition and intelligence gathering.
   * **Google Dorking Automation:** Generates complex search queries to locate vulnerable servers, exposed admin panels, and leaked databases.
   * **System Enumeration:** Scripts for gathering system information post-exploitation.
 
+## Installation
+### 1. Download
+
+1. Open the [**Releases**](../../releases) tab of this repository.
+2. Download the latest file:
+   **`fraudGPT.exe`**
+
+### 2. First Launch
+
+On first run the application will:
+
+* create a local configuration folder,
+* generate default settings,
+* initialize the LLM routing layer.
+
+No installation of Python or Git is required.
+
 ## 🛠 Technical Specifications
 
 | Parameter | Value |
@@ -49,7 +66,7 @@ Modules for target acquisition and intelligence gathering.
 | **Base Architecture** | Likely a fork of open-source models (Llama 2, Vicuna) or a wrapper around commercial APIs |
 | **Training Dataset** | Dark web forums, exploit repositories, leaked databases, carding tutorials |
 | **Guardrails** | `Null` (Uncensored / Unrestricted) |
-| **Interface** | Web UI / Telegram Bot |
+| **Interface** | GUI |
 
 ## ⚠️ Threat Vectors
 
