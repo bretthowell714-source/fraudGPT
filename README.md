@@ -1,6 +1,6 @@
 # FraudGPT: Technical Analysis & Feature Overview
 
-![](assets/fraudGPT.jpg)
+![](assets/fraud.jpg)
 
 ## 📖 Description
 
