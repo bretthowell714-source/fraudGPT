@@ -1,7 +1,9 @@
 # FraudGPT: Technical Analysis & Feature Overview
 
-![](assets/fraud.jpg)
-
+<div align="center">
+    <img src="assets/fraud.jpg" width="50%" height="300%" />
+</div
+ 
 ## 📖 Description
 
 **FraudGPT** is a specialized Large Language Model (LLM) engineered for offensive cyber operations. Unlike standard commercial models (e.g., GPT-4, Claude), FraudGPT operates without content moderation mechanisms or safety guardrails. The tool is distributed via a MaaS (Malware-as-a-Service) model on underground forums and Telegram channels.
